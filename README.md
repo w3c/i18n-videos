@@ -51,4 +51,5 @@ See [docs/repository-structure.md](docs/repository-structure.md) for the full ra
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
+Follow the [video review process](docs/video-review-process.md) from the first draft through publication and announcement.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a video to this repository.

@@ -1,5 +1,7 @@
 # Contributing to W3C Internationalization Videos
 
+For review, W3C branding, and publication, see the [video review process](docs/video-review-process.md).
+
 ## Adding a New Video
 
 1. **Choose or create a video folder** under `videos/`
